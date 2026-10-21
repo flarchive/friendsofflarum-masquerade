@@ -1,0 +1,81 @@
+{
+    "name": "fof/masquerade",
+    "description": "User profile builder extension for your Flarum forum.",
+    "keywords": [
+        "extension",
+        "flarum",
+        "user profile",
+        "member profile",
+        "profile"
+    ],
+    "type": "flarum-extension",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "FriendsOfFlarum",
+            "homepage": "https://friendsofflarum.org"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/FriendsOfFlarum/masquerade/issues",
+        "source": "https://github.com/FriendsOfFlarum/masquerade",
+        "forum": "https://discuss.flarum.org/d/5791"
+    },
+    "require": {
+        "php": "^8.3",
+        "flarum/core": "^2.0.0"
+    },
+    "require-dev": {
+        "flarum/phpstan": "^2.0.0",
+        "flarum/gdpr": "^2.0",
+        "flarum/audit": "^2.0",
+        "flarum/testing": "^2.0"
+    },
+    "extra": {
+        "flarum-extension": {
+            "title": "FoF Masquerade",
+            "category": "feature",
+            "icon": {
+                "image": "resources/logo.svg",
+                "backgroundColor": "#e74c3c",
+                "backgroundSize": "90%",
+                "backgroundRepeat": "no-repeat",
+                "backgroundPosition": "center"
+            },
+            "optional-dependencies": [
+                "flarum/gdpr",
+                "flarum/audit"
+            ]
+        },
+        "flarum-cli": {
+            "modules": {
+                "githubActions": true
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "FoF\\Masquerade\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "FoF\\Masquerade\\Tests\\": "tests/"
+        }
+    },
+    "minimum-stability": "beta",
+    "prefer-stable": true,
+    "scripts": {
+        "analyse:phpstan": "phpstan analyse",
+        "clear-cache:phpstan": "phpstan clear-result-cache",
+        "test": "@test:integration",
+        "test:integration": "phpunit -c tests/phpunit.integration.xml",
+        "test:setup": "@php tests/integration/setup.php"
+    },
+    "scripts-descriptions": {
+        "analyse:phpstan": "Run static analysis",
+        "test": "Runs all tests.",
+        "test:integration": "Runs all integration tests.",
+        "test:setup": "Sets up a database for use with integration tests. Execute this only once."
+    }
+}
