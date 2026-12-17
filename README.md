@@ -2,13 +2,24 @@
 
 > **Read-only archive of released versions of flagrow/masquerade.** Not for installation: use [Packagist](https://packagist.org/packages/flagrow/masquerade) or the [upstream repository](https://github.com/FriendsOfFlarum/masquerade).
 
-**0** versions archived · Latest: [`3.1.0`](https://github.com/flarchive/friendsofflarum-masquerade/tree/archive/v3.1.0) · License: `MIT` · Flarum: `^2.1.0-beta.1`
+**47** versions archived · Latest: [`3.1.0`](https://github.com/flarchive/friendsofflarum-masquerade/tree/archive/v3.1.0) · License: `MIT` · Flarum: `^2.1.0-beta.1`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `0.1.0` | 2017-05-31 | `^0.1.0-beta.6` | [Browse](https://github.com/flarchive/friendsofflarum-masquerade/tree/archive/v0.1.0) |
+| `0.1.0-beta.1` | 2017-05-16 | `^0.1.0-beta.6` | [Browse](https://github.com/flarchive/friendsofflarum-masquerade/tree/archive/v0.1.0-beta.1) |
+| `0.1.0-beta.2` | 2017-05-16 | `^0.1.0-beta.6` | [Browse](https://github.com/flarchive/friendsofflarum-masquerade/tree/archive/v0.1.0-beta.2) |
+| `0.1.0-beta.3` | 2017-05-17 | `^0.1.0-beta.6` | [Browse](https://github.com/flarchive/friendsofflarum-masquerade/tree/archive/v0.1.0-beta.3) |
+| `0.1.0-beta.3.1` | 2017-05-17 | `^0.1.0-beta.6` | [Browse](https://github.com/flarchive/friendsofflarum-masquerade/tree/archive/v0.1.0-beta.3.1) |
+| `0.1.0-beta.3.2` | 2017-05-17 | `^0.1.0-beta.6` | [Browse](https://github.com/flarchive/friendsofflarum-masquerade/tree/archive/v0.1.0-beta.3.2) |
+| `0.1.0-beta.4` | 2017-07-05 | `^0.1.0-beta.6` | [Browse](https://github.com/flarchive/friendsofflarum-masquerade/tree/archive/v0.1.0-beta.4) |
+| `0.1.1` | 2017-07-05 | `^0.1.0-beta.6` | [Browse](https://github.com/flarchive/friendsofflarum-masquerade/tree/archive/v0.1.1) |
+| `0.1.2` | 2017-07-12 | `^0.1.0-beta.6` | [Browse](https://github.com/flarchive/friendsofflarum-masquerade/tree/archive/v0.1.2) |
+| `0.1.3` | 2017-07-19 | `^0.1.0-beta.6` | [Browse](https://github.com/flarchive/friendsofflarum-masquerade/tree/archive/v0.1.3) |
+
+[View all 47 versions](https://github.com/flarchive/friendsofflarum-masquerade/tags)
 
 Catalog entry: [packages/friendsofflarum-masquerade.json](https://github.com/flarchive/archive-index/blob/main/packages/friendsofflarum-masquerade.json)
 
